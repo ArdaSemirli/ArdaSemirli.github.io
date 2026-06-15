@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arda Semirli | Kişisel Web Sitesi</title>
+    <style>
+        /* Genel Stil Ayarları */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Giriş / Kahraman Bölümü */
+        header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 2px solid #e2e8f0;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: #1e3a8a;
+            margin-bottom: 10px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+            font-size: 0.95rem;
+            color: #64748b;
+        }
+
+        .contact-info a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* Bölüm Yapıları */
+        section {
+            margin-bottom: 40px;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        section h2 {
+            font-size: 1.5rem;
+            color: #1e3a8a;
+            margin-bottom: 15px;
+            border-left: 4px solid #2563eb;
+            padding-left: 10px;
+        }
+
+        p {
+            color: #334155;
+            text-align: justify;
+        }
+
+        /* Yetenekler */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .skill-item {
+            background: #f1f5f9;
+            padding: 10px 15px;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: #475569;
+        }
+
+        /* Projeler ve Eğitim */
+        .card {
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .card:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            margin-bottom: 8px;
+        }
+
+        .card-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #1e293b;
+        }
+
+        .card-badge {
+            font-size: 0.85rem;
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+        .card-date {
+            font-size: 0.9rem;
+            color: #64748b;
+            font-style: italic;
+        }
+
+        .bullet-list {
+            margin-top: 10px;
+            padding-left: 20px;
+        }
+
+        .bullet-list li {
+            margin-bottom: 6px;
+            color: #334155;
+        }
+
+        /* Alt Bilgi */
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Başlık ve İletişim Bilgileri -->
+        <header>
+            <h1>Arda Semirli</h1>
+            <div class="contact-bar">
+                <span class="contact-item"><strong>📱</strong> +90 551 827 2544</span> | 
+                <span class="contact-item"><strong>✉️</strong> semirliarda530@gmail.com</span> | 
+            </div>
+        </header>
+
+        <!-- Özet Bilgi -->
+        <section id="ozet">
+            <h2>Özet Bilgi</h2>
+            <p>
+               Necmettin Erbakan Üniversitesi Yönetim Bilişim Sistemleri (YBS) bölümünde eğitimine devam eden, teknoloji
+ve işletme süreçlerinin kesişim noktalarına ilgi duyan bir öğrenciyim. Akademik eğitimim sürecinde iş
+süreçlerinin analizi, proje yönetimi adımları ve veri yönetimi konularına odaklandım. Veritabanı yönetiminin
+temellerine hakim olarak başlangıç ve orta düzeyde SQL bilgisine sahibim; verileri sorgulama ve
+ilişkilendirme süreçlerini yürütebiliyorum. Ayrıca modern proje yönetim süreçlerinde kullanılan Çevik (Agile)
+ve Scrum metodolojilerine başlangıç / orta düzeyde hakimiyetim bulunmaktadır. Teknik konular ile yönetim
+süreçleri arasında köprü kurabilecek rollerde kendimi geliştirmeyi, teorik bilgilerimi pratik projelerle
+pekiştirmeyi hedefleyen, öğrenmeye açık ve motivasyonu yüksek bir ekip üyesiyim.
+            </p>
+        </section>
+
+        <!-- Yetenekler -->
+        <section id="yetenekler">
+            <h2>Yetenekler & Yetkinlikler</h2>
+            <div class="skills-grid">
+                <div class="skill-item">✓ İş Süreçleri Modelleme</div>
+                <div class="skill-item">✓ Proje Planlama & Yönetimi</div>
+                <div class="skill-item">✓ Risk ve Kriz Yönetimi</div>
+                <div class="skill-item">✓ MS Office (Başlangıç/Orta)</div>
+                <div class="skill-item">✓ Etkili Paydaş İletişimi</div>
+                <div class="skill-item">✓ Analitik & Stratejik Düşünme</div>
+                <div class="skill-item">✓ Çevik (Agile) & Scrum</div>
+            </div>
+        </section>
+
+        <!-- Projeler -->
+        <section id="projeler">
+            <h2>Öne Çıkan Projeler</h2>
+            
+            <div class="card">
+                <div class="card-header">
+                    <span class="card-title">Uluslararası Pazar Giriş ve Strateji Analizi Projesi</span>
+                    <span class="card-badge">Stratejik Yönetim Çalışması</span>
+                </div>
+                <ul class="bullet-list">
+                    <li>Hedef pazarın ticari alışkanlıklarını, lojistik altyapısını ve yasal gerekliliklerini uçtan uca analiz ederek kapsamlı bir pazar giriş stratejisi raporu hazırlandı.</li>
+                    <li>Projenin risk analizleri, potansiyel kriz senaryoları ve pazara uyum süreçleri kurgulanarak yönetim planı başarıyla tamamlandı.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <span class="card-title">Tüketici Davranışları ve Marka Algısı Analizi</span>
+                    <span class="card-badge">İstatistik & Veri Analitiği</span>
+                </div>
+                <ul class="bullet-list">
+                    <li>Tüketici algısını ve marka sadakatini ölçmek amacıyla Likert ölçeği temelinde anket ve veri toplama süreçleri kurgulandı.</li>
+                    <li>Toplanan ham veriler SPSS yazılımı kullanılarak analiz edildi; frekans tabloları ve istatistiksel çıktılar yorumlanarak stratejik karar alma süreçlerini destekleyen içgörüler raporlandı.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <span class="card-title">Yazılım ve Oyun Geliştirme Süreç Yönetimi (Bowling Projesi)</span>
+                    <span class="card-badge">Bireysel Geliştirme Projesi</span>
+                </div>
+                <ul class="bullet-list">
+                    <li>Unity platformu üzerinde geliştirilen interaktif bir projenin tüm süreç planlaması, mantıksal kurgusu ve arayüz (UI) entegrasyon tasarımı üstlenildi.</li>
+                    <li>Projenin zaman ve kapsam yönetimi (Scope Management) yürütülerek, fonksiyonel gereksinimlerin ve algoritma mantığının başarıyla devreye alınması sağlandı.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Eğitim -->
+        <section id="egitim">
+            <h2>Eğitim Bilgileri</h2>
+            <div class="card">
+                <div class="card-header">
+                    <span class="card-title">Necmettin Erbakan Üniversitesi</span>
+                    <span class="card-date">2023 - 2027</span>
+                </div>
+                <p style="font-weight: 600; color: #475569; margin-bottom: 5px;">Yönetim Bilişim Sistemleri (YBS) / Lisans</p>
+                <ul class="bullet-list">
+                    <li><strong>Öne Çıkan Dersler:</strong> Stratejik Yönetim, İş Analizi, Veri Analitiği ve İstatistik, Yönetim Bilişim Sistemleri Temelleri, Proje Yönetimi İlkeleri.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Diller -->
+        <section id="diller">
+            <h2>Yabancı Diller</h2>
+            <p>• <strong>İngilizce:</strong> Temel Seviye (A2)</p>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p style="text-align: center; color: #94a3b8;">&copy; 2026 Arda Semirli. Tüm Hakları Saklıdır.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
